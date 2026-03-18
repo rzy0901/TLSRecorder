@@ -1,0 +1,6 @@
+.env
+*.key
+*.secret
+*.pem
+__pycache__/
+*.py[cod]
